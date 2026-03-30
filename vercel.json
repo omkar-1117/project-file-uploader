@@ -1,0 +1,11 @@
+{
+  "builds": [
+    {
+      "src": "file-uploader-frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "build"
+      }
+    }
+  ]
+}
